@@ -52,7 +52,7 @@
         "pino": "^9.6.0",
         "vscode-jsonrpc": "^8.2.1",
         "vscode-languageserver-protocol": "^3.17.5",
-        "ws": "^8.18.2",
+        "ws": "^8.21.0",
         "zod": "^3.24.4",
         "preact": "^10.26.6"
     },
